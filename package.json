@@ -1,1 +1,14 @@
 
+{
+  "name": "limonada-games-server",
+  "version": "1.0.0",
+  "description": "Servidor online de Limonada Games",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
+
